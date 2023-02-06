@@ -12,7 +12,7 @@ Emphasis on the header-line (not so much on body and footer)
 
 ### Feature branches
 
-As a general rule, push your changes to a feature branch (named `feature/name-in-kebab-case`) and add a PR when you're done. Avoid pushing directly to branch `dev`.
+As a general rule, push your changes to a feature branch (named `feature/name-in-kebab-case`) and add a [PR](../pulls) when you're done. Avoid pushing directly to branch `dev`.
 
 
 ### Main is for releases
