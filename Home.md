@@ -6,7 +6,8 @@ Welcome to the M05-mp-decaillet wiki!
 
 ### Commit messages convention
 
-As a general rule, follow [this syntax](https://gist.github.com/brianclements/841ea7bffdb01346392c) for commit messages.
+As a general rule, follow [this syntax](https://gist.github.com/brianclements/841ea7bffdb01346392c) for commit messages.  
+Emphasis on the header-line (not so much on body and footer)
 
 
 ### Feature branches
